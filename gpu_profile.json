@@ -1,0 +1,31 @@
+{
+  "project": "MFENet",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--manifest",
+      "{root}/data/orssd/val.json",
+      "--output",
+      "{root}/artifacts/gpu/validation.json"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--image",
+      "{root}/assets/real_imagery/orssd_aircraft.png",
+      "--output",
+      "{root}/artifacts/gpu/prediction"
+    ]
+  }
+}

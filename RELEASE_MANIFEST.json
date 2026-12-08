@@ -1,0 +1,290 @@
+{
+  "project": "MFENet",
+  "prepared_date": "2026-12-08",
+  "paper_doi": "10.1109/TGRS.2022.3224815",
+  "implementation_basis": "Supplied article; unspecified choices in docs/IMPLEMENTATION.md",
+  "validation": "Static only; no local model import/execution or CUDA probe",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 109,
+      "sha256": "0bb538463c2c6ccc48794b73157f3ba2d5d71eaa9077ffdaca0e9c8de3d11822"
+    },
+    {
+      "path": "assets/demo_payload.json",
+      "bytes": 399528,
+      "sha256": "3d5cedc404750ea9553eb62c359a523880a22799b1cb3c385b41b946b645d7e9"
+    },
+    {
+      "path": "assets/demo_preview.png",
+      "bytes": 348974,
+      "sha256": "2b14418c9b736381dbccf9b9beff8cd00d515733ba2043f7a7602426ac9b5f6d"
+    },
+    {
+      "path": "assets/real_imagery/eorssd_river.png",
+      "bytes": 55787,
+      "sha256": "41f44989c4c732bb86c89b4912f2140a13fac8fd35f0252e23416c631653483c"
+    },
+    {
+      "path": "assets/real_imagery/eorssd_river_reference.png",
+      "bytes": 6597,
+      "sha256": "74218aa319a96f6d9ccc0848ca12ca930fcd157883ff45253524c82c86cf27ea"
+    },
+    {
+      "path": "assets/real_imagery/eorssd_tanks.png",
+      "bytes": 64861,
+      "sha256": "b2db636d61f5d86d196a9f31f3bf8b7cfd25a2c4a66dd09f3033f0ce012639e0"
+    },
+    {
+      "path": "assets/real_imagery/eorssd_tanks_reference.png",
+      "bytes": 6576,
+      "sha256": "d614f64e86f4ad0bc58ac50defe3852db95544ab5779f8dd29248fb442c33481"
+    },
+    {
+      "path": "assets/real_imagery/orsi4199_aircraft.png",
+      "bytes": 45161,
+      "sha256": "9df92381acbcc15ea22d144ba176161b682a822ecb060c2f4cf882ded6e48a72"
+    },
+    {
+      "path": "assets/real_imagery/orsi4199_aircraft_reference.png",
+      "bytes": 5176,
+      "sha256": "5f9e0667adb006beb839e8aca8d6c50349f803bf464f58f9b719de3a91aa9e09"
+    },
+    {
+      "path": "assets/real_imagery/orsi4199_ships.png",
+      "bytes": 13609,
+      "sha256": "55df2c80bb8b8e5832db7a5c01d37b485ddbc3feec47300f56a612f898299e93"
+    },
+    {
+      "path": "assets/real_imagery/orsi4199_ships_reference.png",
+      "bytes": 1313,
+      "sha256": "595c7b395383a2ec76978fc832b972d2924b28bf7db100684a334d1e50f019b8"
+    },
+    {
+      "path": "assets/real_imagery/orssd_aircraft.png",
+      "bytes": 48596,
+      "sha256": "18fd33bf387ebc71df88fbdd23b0540c32adceb0758fc5638e7d6af6aede1be0"
+    },
+    {
+      "path": "assets/real_imagery/orssd_aircraft_reference.png",
+      "bytes": 2790,
+      "sha256": "60f3f8be6a0430576d49645670b11cf828955d982c5bafe2afdb3dbb5e666bc4"
+    },
+    {
+      "path": "assets/real_imagery/orssd_vehicles.png",
+      "bytes": 46173,
+      "sha256": "247cc4afd1e70bc2e5f8f0acdc1d1bd97cef05779678c0bee3e9a33f4a4e4cc8"
+    },
+    {
+      "path": "assets/real_imagery/orssd_vehicles_reference.png",
+      "bytes": 2098,
+      "sha256": "a94e2b22a6db7b8446cbc70a5a55ba73ebe1aacb62dbcc2ef5ea2d855307757e"
+    },
+    {
+      "path": "assets/real_imagery/provenance.json",
+      "bytes": 4197,
+      "sha256": "3a3d47768b02bf3117a3e55248a07d032e97474b1f20ab3b802b8798fc556c7c"
+    },
+    {
+      "path": "assets/real_imagery/README.md",
+      "bytes": 1114,
+      "sha256": "8205c68996437dfcad21b85f66520cf57e53d1814c6a1192e38a779c7d7b584d"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 767,
+      "sha256": "36a78570695720037dce2198ff14c52db87fdc43a96019d8a7d14ea819d530a1"
+    },
+    {
+      "path": "configs/eorssd.json",
+      "bytes": 1426,
+      "sha256": "04b595f68c72c20888b195bb48081a4b92b708cb4d7280fc24eee1f67cdff278"
+    },
+    {
+      "path": "configs/orsi4199.json",
+      "bytes": 1432,
+      "sha256": "5bb5accf499cf921dddf93ffaab5e92352ff16f2b303c72ef59788068af3b694"
+    },
+    {
+      "path": "configs/orssd.json",
+      "bytes": 1423,
+      "sha256": "629098b6c3a3635ccbe0222bd655f1222af2a5f45cb389d4789351ddbbafdd59"
+    },
+    {
+      "path": "configs/README.md",
+      "bytes": 1016,
+      "sha256": "0d2230d0d6857730e119fab7dfb5421b29c126e628ec8ac54782f964878bd825"
+    },
+    {
+      "path": "demo.html",
+      "bytes": 410929,
+      "sha256": "c29d5c3c6eeaf3a3922c861db753e3c9c218a7e956d956e7bc3fc81a230218b7"
+    },
+    {
+      "path": "DEMO.md",
+      "bytes": 1806,
+      "sha256": "e11f23bbf0972219a33e24fece859f035d57ceb513a1983d379763205c484463"
+    },
+    {
+      "path": "demo.py",
+      "bytes": 2143,
+      "sha256": "f0375f3df0f64f88c85a21905d9950aa2019854bc4abafe0ae8b7da8426a5d7b"
+    },
+    {
+      "path": "docs/DATASETS.md",
+      "bytes": 3757,
+      "sha256": "57289bdb698cfee91c9bc8c64f4e24adbe200fe7468d4cea298bb7376dd6d0d3"
+    },
+    {
+      "path": "docs/IMPLEMENTATION.md",
+      "bytes": 8584,
+      "sha256": "88750dad58278eba7a456fd933b9d075e63a187f47d432ba507b41fc51646876"
+    },
+    {
+      "path": "GPU.md",
+      "bytes": 2645,
+      "sha256": "e52decb398cddac119702a7bec216ecbf28c47a33d20c2cd10894ce66f97fb75"
+    },
+    {
+      "path": "gpu.py",
+      "bytes": 3930,
+      "sha256": "15d2c488e5d879dc63b8f8dcea36e31f54474b0a52a083cce72cc023ee75e00d"
+    },
+    {
+      "path": "gpu_config.json",
+      "bytes": 1419,
+      "sha256": "b6dcce09046361c93cbedbfa24300b58bfb0c1c80055c762b6f8b05994633f9a"
+    },
+    {
+      "path": "gpu_profile.json",
+      "bytes": 664,
+      "sha256": "6a381df28fbce265ebf7b37980b3c65d8fd96a747760f0a1929217cc77cfc025"
+    },
+    {
+      "path": "gpu_runtime.py",
+      "bytes": 3335,
+      "sha256": "ac6d778c6bb547dbf52c5bff6495119a8d5f15d88861c77ced79a5323f15e2cf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1091,
+      "sha256": "61c0e64410453d4aa3af5fb62bafe7ecfc0976a48ecc5928a9a032b7aabb6301"
+    },
+    {
+      "path": "mfenet/__init__.py",
+      "bytes": 103,
+      "sha256": "aeff9ab1bd617f7ef2a98221f1331c4598898ffc241f03c009d28c7560296d78"
+    },
+    {
+      "path": "mfenet/blocks.py",
+      "bytes": 6786,
+      "sha256": "7b401df794449599dd9e3d6be4c416599d50ad141afae7046c4cbdf9975cdacb"
+    },
+    {
+      "path": "mfenet/boundary.py",
+      "bytes": 2921,
+      "sha256": "ae4f3ea7f1f1a4846cf48abb128be636b88be744f95f8783fbd86b8a497cf82b"
+    },
+    {
+      "path": "mfenet/data.py",
+      "bytes": 5273,
+      "sha256": "9840e38fe5cfd6e1c72940c2636d796cf6024d105e8b8c02174ad9f8c44aabf7"
+    },
+    {
+      "path": "mfenet/engine.py",
+      "bytes": 8606,
+      "sha256": "794f117e79044eb1a7d3c08e2aac2e661efe9c890c007a1459b485ae43f53b27"
+    },
+    {
+      "path": "mfenet/inference.py",
+      "bytes": 3378,
+      "sha256": "738c54450be52a205d3464bcab63f4703bc2a646ed39dace7682347b49d54587"
+    },
+    {
+      "path": "mfenet/labels.py",
+      "bytes": 2371,
+      "sha256": "4d175dcce9cb53b3c8d3e2021200fc0ec309f35adad9cadd6f8f3da6974fc653"
+    },
+    {
+      "path": "mfenet/losses.py",
+      "bytes": 1906,
+      "sha256": "a1de432bda199f0602683573ae38c25ea2a446cdb84350b01bb1e88da18c90f5"
+    },
+    {
+      "path": "mfenet/metrics.py",
+      "bytes": 2518,
+      "sha256": "ee6c8eb7e586dbd3322937b28a4b19dd0effa3cf55c7d07c865bdb068b607610"
+    },
+    {
+      "path": "mfenet/model.py",
+      "bytes": 4074,
+      "sha256": "3e1f4681958e381f0f43ce96d16b9dd23d8b46a0d57cac0bbfc8b7ae388681ad"
+    },
+    {
+      "path": "prepare_data.py",
+      "bytes": 3130,
+      "sha256": "9da18dacdc820bd600efee86196a1107eb878085e500d18cd88eaf2f56c2e290"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8154,
+      "sha256": "20216ddbc55b644da02704949881ee4e5e6dfa3dbac437a91dfeec54aeffee20"
+    },
+    {
+      "path": "requirements-gpu.txt",
+      "bytes": 21,
+      "sha256": "e6e2dfcb6ceb55a4f47bd7d7227393d63fbcbd4a9bbf0ffce22b7464186d9644"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 86,
+      "sha256": "598ab6b199b35f0dc0cb0d26e3633c511e6cdad3586e29d1dacb590ab510d3a4"
+    },
+    {
+      "path": "run.py",
+      "bytes": 3106,
+      "sha256": "e141e37e04dbf47028a7a30d9ad839a16d9b443de447a3fb537f3639ed8215d3"
+    },
+    {
+      "path": "SOURCE_CHECKS.json",
+      "bytes": 565,
+      "sha256": "f6abfaa0fcb576c0bd9dcb027b96f14e013e0624f2a90b6bc63d7ee962304911"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1086,
+      "sha256": "00ddf2bcd028a8bc0ac6909c3e43886f141932b102df4cca4ba7019379dad791"
+    },
+    {
+      "path": "tools/check_runtime.py",
+      "bytes": 3767,
+      "sha256": "60be351849dff3fe052f31e773634b80fd18d65ee4a5e5679756e467d2f9fa05"
+    },
+    {
+      "path": "tools/check_source.py",
+      "bytes": 4984,
+      "sha256": "0458dda0421231c25a1ba6a99801bdc590cfa9bab19fc6470e403148ebb85441"
+    },
+    {
+      "path": "tools/embed_prediction.py",
+      "bytes": 2690,
+      "sha256": "fd5bcc83c027ab4664d28984b4d7e81c1c0115c8867d7ce39c0311498eaa6213"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 633,
+      "sha256": "260af127b583988b0fccd77f1189f08199922ddf6bb32fba498feb372d3afc36"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1584,
+      "sha256": "0e46c10c12b5dda48b2493cec0858f35cd980640d782e8ff3676ff557633782d"
+    },
+    {
+      "path": "VIEWER_CHECKS.json",
+      "bytes": 503,
+      "sha256": "5426e4e8092e3af70996b65eab86293e9fedfd16803d3908792f7727124f5796"
+    }
+  ]
+}

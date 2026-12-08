@@ -1,0 +1,158 @@
+{
+  "doi": "10.1109/TGRS.2022.3224815",
+  "figure": 8,
+  "pdf_page": 9,
+  "source_dimensions": [
+    1170,
+    409
+  ],
+  "coordinates": "left,top,right,bottom; right/bottom excluded",
+  "rights": "Publication excerpts retain IEEE/article rights and are excluded from the code MIT license.",
+  "reference_status": "Published qualitative reference panels, not raw dataset labels or model predictions.",
+  "samples": [
+    {
+      "id": "orssd_aircraft",
+      "dataset": "ORSSD",
+      "image": {
+        "path": "assets/real_imagery/orssd_aircraft.png",
+        "crop_box": [
+          0,
+          0,
+          177,
+          177
+        ],
+        "sha256": "18fd33bf387ebc71df88fbdd23b0540c32adceb0758fc5638e7d6af6aede1be0"
+      },
+      "reference": {
+        "path": "assets/real_imagery/orssd_aircraft_reference.png",
+        "crop_box": [
+          0,
+          189,
+          177,
+          366
+        ],
+        "sha256": "60f3f8be6a0430576d49645670b11cf828955d982c5bafe2afdb3dbb5e666bc4"
+      }
+    },
+    {
+      "id": "orssd_vehicles",
+      "dataset": "ORSSD",
+      "image": {
+        "path": "assets/real_imagery/orssd_vehicles.png",
+        "crop_box": [
+          189,
+          0,
+          366,
+          177
+        ],
+        "sha256": "247cc4afd1e70bc2e5f8f0acdc1d1bd97cef05779678c0bee3e9a33f4a4e4cc8"
+      },
+      "reference": {
+        "path": "assets/real_imagery/orssd_vehicles_reference.png",
+        "crop_box": [
+          189,
+          189,
+          366,
+          366
+        ],
+        "sha256": "a94e2b22a6db7b8446cbc70a5a55ba73ebe1aacb62dbcc2ef5ea2d855307757e"
+      }
+    },
+    {
+      "id": "eorssd_river",
+      "dataset": "EORSSD",
+      "image": {
+        "path": "assets/real_imagery/eorssd_river.png",
+        "crop_box": [
+          402,
+          0,
+          579,
+          177
+        ],
+        "sha256": "41f44989c4c732bb86c89b4912f2140a13fac8fd35f0252e23416c631653483c"
+      },
+      "reference": {
+        "path": "assets/real_imagery/eorssd_river_reference.png",
+        "crop_box": [
+          402,
+          189,
+          579,
+          366
+        ],
+        "sha256": "74218aa319a96f6d9ccc0848ca12ca930fcd157883ff45253524c82c86cf27ea"
+      }
+    },
+    {
+      "id": "eorssd_tanks",
+      "dataset": "EORSSD",
+      "image": {
+        "path": "assets/real_imagery/eorssd_tanks.png",
+        "crop_box": [
+          590,
+          0,
+          767,
+          177
+        ],
+        "sha256": "b2db636d61f5d86d196a9f31f3bf8b7cfd25a2c4a66dd09f3033f0ce012639e0"
+      },
+      "reference": {
+        "path": "assets/real_imagery/eorssd_tanks_reference.png",
+        "crop_box": [
+          590,
+          189,
+          767,
+          366
+        ],
+        "sha256": "d614f64e86f4ad0bc58ac50defe3852db95544ab5779f8dd29248fb442c33481"
+      }
+    },
+    {
+      "id": "orsi4199_aircraft",
+      "dataset": "ORSI-4199",
+      "image": {
+        "path": "assets/real_imagery/orsi4199_aircraft.png",
+        "crop_box": [
+          803,
+          0,
+          980,
+          177
+        ],
+        "sha256": "9df92381acbcc15ea22d144ba176161b682a822ecb060c2f4cf882ded6e48a72"
+      },
+      "reference": {
+        "path": "assets/real_imagery/orsi4199_aircraft_reference.png",
+        "crop_box": [
+          803,
+          189,
+          980,
+          366
+        ],
+        "sha256": "5f9e0667adb006beb839e8aca8d6c50349f803bf464f58f9b719de3a91aa9e09"
+      }
+    },
+    {
+      "id": "orsi4199_ships",
+      "dataset": "ORSI-4199",
+      "image": {
+        "path": "assets/real_imagery/orsi4199_ships.png",
+        "crop_box": [
+          992,
+          0,
+          1169,
+          177
+        ],
+        "sha256": "55df2c80bb8b8e5832db7a5c01d37b485ddbc3feec47300f56a612f898299e93"
+      },
+      "reference": {
+        "path": "assets/real_imagery/orsi4199_ships_reference.png",
+        "crop_box": [
+          992,
+          189,
+          1169,
+          366
+        ],
+        "sha256": "595c7b395383a2ec76978fc832b972d2924b28bf7db100684a334d1e50f019b8"
+      }
+    }
+  ]
+}

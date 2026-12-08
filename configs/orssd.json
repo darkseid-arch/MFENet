@@ -1,0 +1,77 @@
+{
+  "model": {
+    "in_channels": 3,
+    "widths": [
+      32,
+      64,
+      128,
+      256,
+      256,
+      256
+    ],
+    "feature_channels": 64,
+    "ram_steps": 3,
+    "boundary_stacks": 2,
+    "freeze_bn": false,
+    "use_mfe": true,
+    "use_sfg": true,
+    "use_bom": true
+  },
+  "data": {
+    "train": "../data/orssd/train_all.json",
+    "val": null,
+    "test": "../data/orssd/test_all.json",
+    "num_classes": 2,
+    "class_names": [
+      "background",
+      "salient_object"
+    ],
+    "label_mode": "binary",
+    "ignore_index": 255,
+    "foreground_values": [
+      1,
+      255
+    ],
+    "background_values": [
+      0
+    ],
+    "ignore_values": [],
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "image_scale": 255,
+    "crop_size": 256,
+    "patches_per_scene": 1,
+    "color_jitter": 0,
+    "rotate90": true
+  },
+  "training": {
+    "output": "../artifacts/orssd",
+    "epochs": 100,
+    "batch_size": 24,
+    "workers": 4,
+    "lr": 0.0001,
+    "momentum": 0.9,
+    "weight_decay": 0,
+    "hold_epochs": 40,
+    "decay_gamma": 0.95,
+    "precision": "fp32",
+    "seed": 42,
+    "clip_grad": 1,
+    "ssim_window": 11,
+    "loss_weights": [
+      1,
+      1,
+      1
+    ],
+    "select_best": false
+  },
+  "validation": {
+    "size": 256,
+    "mode": "resize",
+    "overlap": 64,
+    "metric_normalize": true
+  }
+}

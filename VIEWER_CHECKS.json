@@ -1,0 +1,13 @@
+{
+  "scope": "static_syntax_payload_and_image_review",
+  "javascript_syntax": "passed_node_check",
+  "embedded_input_reference_pairs": 6,
+  "default_model_predictions": 0,
+  "external_image_fetches": 0,
+  "reference_provenance": "Figure 8, PDF page 9; individually hashed crops",
+  "preview_image": "assets/demo_preview.png",
+  "preview_visual_review": "passed",
+  "browser_interaction": "not_executed",
+  "imported_prediction_browser_exercise": "not_executed",
+  "model_executed": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "mode": "static_only",
+  "python_sources": 18,
+  "training_profiles": 4,
+  "local_markdown_links": 14,
+  "real_image_reference_pairs": 6,
+  "default_predictions": 0,
+  "checks": [
+    "Python AST",
+    "repository imports",
+    "configuration/model fields",
+    "label and split invariants",
+    "local links",
+    "embedded image/reference byte hashes and dimensions",
+    "English text"
+  ],
+  "model_imported": false,
+  "model_executed": false,
+  "gpu_probed": false,
+  "runtime_checks": "supplied_not_executed"
+}
