@@ -4,7 +4,7 @@ PyTorch code accompanying **Multiscale Feature Enhancement Network for Salient O
 
 Zhen Wang, Jianxin Guo, Chuanlei Zhang and Buhong Wang. *IEEE Transactions on Geoscience and Remote Sensing*, volume 60, article 5634819, 2022.
 
-MFENet contains global feature perception (**GFP**), mixed feature enhancement (**MFE**), semantic feature guidance (**SFG**) and boundary optimization (**BOM**). The implementation includes six encoder-decoder levels, spatial perception, residual channel/spatial attention, recurrent spatial attention, progressive feature fusion, cross-boundary refinement and a classification/SSIM/MSE cascade loss. GPU training, checkpoint resume, original-size evaluation and saliency prediction are provided. Code and documentation are English. [Paper mapping and implementation choices](docs/IMPLEMENTATION.md).
+MFENet contains global feature perception (**GFP**), mixed feature enhancement (**MFE**), semantic feature guidance (**SFG**) and boundary optimization (**BOM**). The implementation includes six encoder-decoder levels, spatial perception, residual channel/spatial attention, recurrent spatial attention, progressive feature fusion, cross-boundary refinement and a classification/SSIM/MSE cascade loss. GPU training, checkpoint resume, original-size evaluation and saliency prediction are provided. [Paper mapping and implementation choices](docs/IMPLEMENTATION.md).
 
 ## Real aerial imagery demo
 
